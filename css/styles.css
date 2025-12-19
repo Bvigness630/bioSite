@@ -3,3 +3,258 @@
     Date: 12/2/2025
     File: styles.css
 */
+/* Fonts */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #111111, #333333); /* Dark gradient background */
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+header {
+    background-color: #510505; /* Maroon */
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    font-family: 'Oswald', sans-serif; /* Nav font */
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #FFD700; /* Gold */
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffffff; /* Pseudo-selector hover */
+}
+
+/* Hero Section */
+/* Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 70vh;           
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;        
+    justify-content: flex-start;    
+    text-align: left;
+    padding: 40px;
+}
+
+/* Hero image */
+.hero-img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+/* Hero text */
+.hero h1,
+.hero p {
+    position: relative;
+    z-index: 3;
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    color: #FFD700;
+}
+
+
+/* Achievements Section */
+.achievements .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.achievements .column {
+    flex: 1;
+    padding: 20px;
+    min-width: 300px;
+}
+
+.achievements .row:nth-child(even) {
+    background-color: #222;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th, table td {
+    border: 1px solid #FFD700;
+    padding: 10px;
+    text-align: left;
+}
+
+ul.mobile-offers {
+    display: none;
+    list-style: disc;
+    padding-left: 20px;
+}
+
+/* School logos */
+.school-logo {
+    width: 40px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #111;
+}
+
+/* Media Queries */
+@media (max-width: 1024px) {
+    .achievements .row {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    ul.mobile-offers {
+        display: block;
+    }
+
+    table {
+        display: none;
+    }
+}
+
+/* Print Styles */
+@media print {
+    body {
+        color: #000;
+        background: #fff;
+    }
+    nav, footer {
+        display: none;
+    }
+}
+
+/* About Page */
+.about {
+    padding: 40px 20px;
+}
+
+.about h2 {
+    text-align: center;
+    color: #FFD700;
+    margin-bottom: 30px;
+}
+
+.about-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.about-column {
+    flex: 1;
+    min-width: 300px;
+}
+
+.bio-img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+}
+
+/* Hobby Page */
+.hobbies {
+    padding: 40px 20px;
+}
+
+.hobbies h2 {
+    text-align: center;
+    color: #FFD700;
+    margin-bottom: 20px;
+}
+
+.hobbies p {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery figure {
+    background-color: #222;
+    padding: 10px;
+    border: 2px solid #800000;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.gallery figcaption {
+    text-align: center;
+    margin-top: 10px;
+    color: #FFD700;
+}
+
+/* Responsive Gallery */
+@media (max-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .about-row {
+        flex-direction: column;
+    }
+}
