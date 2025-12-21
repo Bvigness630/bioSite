@@ -1,6 +1,6 @@
 /* 
     Author: Boyd Vigness
-    Date: 12/2/2025
+    Date: 12/21/2025
     File: styles.css
 */
 /* Fonts */
@@ -8,14 +8,14 @@ body {
     font-family: 'Roboto', sans-serif;
     margin: 0;
     padding: 0;
-    background: linear-gradient(135deg, #111111, #333333); /* Dark gradient background */
+    background: linear-gradient(135deg, #111111, #333333); 
     color: #fff;
     overflow-x: hidden;
 }
 
 /* Navigation */
 header {
-    background-color: #510505; /* Maroon */
+    background-color: #510505; 
 }
 
 nav ul {
@@ -41,7 +41,6 @@ nav ul li a:hover {
     color: #ffffff; /* Pseudo-selector hover */
 }
 
-/* Hero Section */
 /* Hero Section */
 .hero {
     position: relative;
@@ -73,7 +72,7 @@ nav ul li a:hover {
     position: relative;
     z-index: 3;
     color: #fff;
-    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    text-shadow: 2px 2px 8px rgba(0,0,0,3);
 }
 
 .hero h1 {
@@ -156,6 +155,22 @@ footer {
 
     table {
         display: none;
+    }
+    .hero {
+        height: 45vh;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+    nav ul li {
+        margin: 10px 0;
+        text-align: center;
     }
 }
 
@@ -257,4 +272,10 @@ footer {
     .about-row {
         flex-direction: column;
     }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
