@@ -61,6 +61,7 @@ nav ul li a:hover {
     left: 50%;
     width: 100%;
     height: 100%;
+    /* NOT COVERED IN TEXTBOOK: object-fit used for responsive hero image */
     object-fit: cover;
     transform: translate(-50%, -50%);
     z-index: 1;
@@ -78,6 +79,8 @@ nav ul li a:hover {
 .hero h1 {
     font-size: 3rem;
     margin-bottom: 10px;
+    /* NOT COVERED IN TEXTBOOK: clamp() used for responsive text*/
+    font-size: clamp(1.8rem, 5vw, 3rem);
 }
 
 .hero p {
